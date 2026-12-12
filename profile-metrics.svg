@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="430" viewBox="0 0 1440 430" role="img" aria-labelledby="title desc">
+<title id="title">Abdelrahman El-Harouny — GitHub profile metrics</title>
+<desc id="desc">Automatically refreshed public GitHub metrics and programming language distribution.</desc>
+<defs>
+  <linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0A0F12"/><stop offset="1" stop-color="#111B1F"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#D7F36A"/><stop offset="1" stop-color="#9BD7B2"/></linearGradient>
+</defs>
+<rect width="1440" height="430" rx="18" fill="url(#background)"/>
+<path d="M52 77H1388" stroke="#34464A"/>
+<circle cx="60" cy="43" r="5" fill="#D7F36A"/>
+<text x="76" y="47" fill="#D7F36A" font-family="monospace" font-size="11" font-weight="700" letter-spacing="2">GITHUB / PUBLIC PROFILE SIGNAL</text>
+<text x="1387" y="47" text-anchor="end" fill="#81918D" font-family="monospace" font-size="10" letter-spacing="1">LAST REFRESHED 2026-12-12 09:42 UTC</text>
+
+  <g transform="translate(52 104)">
+    <rect width="315" height="116" rx="10" fill="#121D21" stroke="#34464A"/>
+    <text x="22" y="31" fill="#8D9E98" font-family="monospace" font-size="10" font-weight="700" letter-spacing="1.5">FOLLOWERS</text>
+    <text x="22" y="79" fill="#F1F3EC" font-family="Arial,Helvetica,sans-serif" font-size="39" font-weight="800">5</text>
+    <text x="22" y="101" fill="#71827D" font-family="Arial,Helvetica,sans-serif" font-size="10">People following this account</text>
+  </g>
+  <g transform="translate(389 104)">
+    <rect width="315" height="116" rx="10" fill="#121D21" stroke="#34464A"/>
+    <text x="22" y="31" fill="#8D9E98" font-family="monospace" font-size="10" font-weight="700" letter-spacing="1.5">PUBLIC REPOSITORIES</text>
+    <text x="22" y="79" fill="#F1F3EC" font-family="Arial,Helvetica,sans-serif" font-size="39" font-weight="800">18</text>
+    <text x="22" y="101" fill="#71827D" font-family="Arial,Helvetica,sans-serif" font-size="10">Repositories visible on GitHub</text>
+  </g>
+  <g transform="translate(726 104)">
+    <rect width="315" height="116" rx="10" fill="#121D21" stroke="#34464A"/>
+    <text x="22" y="31" fill="#8D9E98" font-family="monospace" font-size="10" font-weight="700" letter-spacing="1.5">STARS EARNED</text>
+    <text x="22" y="79" fill="#F1F3EC" font-family="Arial,Helvetica,sans-serif" font-size="39" font-weight="800">18</text>
+    <text x="22" y="101" fill="#71827D" font-family="Arial,Helvetica,sans-serif" font-size="10">Stars across owned public repositories</text>
+  </g>
+  <g transform="translate(1063 104)">
+    <rect width="315" height="116" rx="10" fill="#121D21" stroke="#34464A"/>
+    <text x="22" y="31" fill="#8D9E98" font-family="monospace" font-size="10" font-weight="700" letter-spacing="1.5">FORKS</text>
+    <text x="22" y="79" fill="#F1F3EC" font-family="Arial,Helvetica,sans-serif" font-size="39" font-weight="800">0</text>
+    <text x="22" y="101" fill="#71827D" font-family="Arial,Helvetica,sans-serif" font-size="10">Forks across owned public repositories</text>
+  </g>
+<text x="54" y="259" fill="#F1F3EC" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" letter-spacing=".7">LANGUAGE FOOTPRINT</text>
+<text x="1386" y="259" text-anchor="end" fill="#81918D" font-family="monospace" font-size="10" letter-spacing="1">ORIGINAL, NON-ARCHIVED REPOSITORIES</text>
+<rect x="54" y="298" width="1332" height="16" rx="8" fill="#26363B"/>
+<clipPath id="barClip"><rect x="54" y="298" width="1332" height="16" rx="8"/></clipPath>
+<g clip-path="url(#barClip)"><rect x="54.00" y="298" width="1022.66" height="16" fill="#D6A77D"/><rect x="1076.66" y="298" width="176.77" height="16" fill="#D7F36A"/><rect x="1253.43" y="298" width="87.92" height="16" fill="#79C9D2"/><rect x="1341.35" y="298" width="30.37" height="16" fill="#B9D9A0"/><rect x="1371.71" y="298" width="6.78" height="16" fill="#E4BD75"/><rect x="1378.49" y="298" width="2.25" height="16" fill="#9CB8D0"/></g>
+
+  <g transform="translate(54 353)">
+    <circle cx="5" cy="-4" r="5" fill="#D6A77D"/>
+    <text x="20" y="0" fill="#DCE4DE" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700">Jupyter Notebook</text>
+    <text x="405" y="0" text-anchor="end" fill="#8D9E98" font-family="monospace" font-size="12">76.8%</text>
+  </g>
+  <g transform="translate(504 353)">
+    <circle cx="5" cy="-4" r="5" fill="#D7F36A"/>
+    <text x="20" y="0" fill="#DCE4DE" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700">Python</text>
+    <text x="405" y="0" text-anchor="end" fill="#8D9E98" font-family="monospace" font-size="12">13.3%</text>
+  </g>
+  <g transform="translate(954 353)">
+    <circle cx="5" cy="-4" r="5" fill="#79C9D2"/>
+    <text x="20" y="0" fill="#DCE4DE" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700">TypeScript</text>
+    <text x="405" y="0" text-anchor="end" fill="#8D9E98" font-family="monospace" font-size="12">6.6%</text>
+  </g>
+  <g transform="translate(54 391)">
+    <circle cx="5" cy="-4" r="5" fill="#B9D9A0"/>
+    <text x="20" y="0" fill="#DCE4DE" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700">JavaScript</text>
+    <text x="405" y="0" text-anchor="end" fill="#8D9E98" font-family="monospace" font-size="12">2.3%</text>
+  </g>
+  <g transform="translate(504 391)">
+    <circle cx="5" cy="-4" r="5" fill="#E4BD75"/>
+    <text x="20" y="0" fill="#DCE4DE" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700">C++</text>
+    <text x="405" y="0" text-anchor="end" fill="#8D9E98" font-family="monospace" font-size="12">0.5%</text>
+  </g>
+  <g transform="translate(954 391)">
+    <circle cx="5" cy="-4" r="5" fill="#9CB8D0"/>
+    <text x="20" y="0" fill="#DCE4DE" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700">C</text>
+    <text x="405" y="0" text-anchor="end" fill="#8D9E98" font-family="monospace" font-size="12">0.2%</text>
+  </g>
+<path d="M52 402H1388" stroke="#34464A"/>
+<text x="54" y="419" fill="#71827D" font-family="monospace" font-size="9" letter-spacing="1">SOURCE: GITHUB REST API · PUBLIC ACCOUNT &amp; REPOSITORY DATA</text>
+<text x="1386" y="419" text-anchor="end" fill="#71827D" font-family="monospace" font-size="9" letter-spacing="1">AUTO-UPDATED EVERY 6 HOURS</text>
+</svg>
